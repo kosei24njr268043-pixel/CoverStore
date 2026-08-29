@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cover Store | オリジナル雑誌オンラインショップ</title>
+
+    <meta name="description" content="オリジナル雑誌を販売するオンラインショップ Cover Store">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+        Cover Store
+    </div>
+
+<nav>
+
+<a href="#new">新着</a>
+
+<a href="favorites.html">
+    お気に入り
+</a>
+
+<a href="#featured">特集</a>
+
+<a href="#about">About</a>
+
+   <form
+    class="search-box"
+    action="search.html"
+    method="get"
+>
+
+    <input
+        type="text"
+        id="search-input"
+        name="keyword"
+        placeholder="雑誌を検索..."
+        autocomplete="off"
+    >
+
+<button id="search-button" type="button">
+
+    <img
+        src="images/虫眼鏡.png"
+        alt="検索"
+    >
+
+</button>
+
+    </form>
+    
+
+
+</nav>
+
+</header>
+
+
+
+<section class="hero">
+
+    <div class="hero-slider">
+
+        <!-- ENDFIELD -->
+        <div class="hero-slide active">
+
+            <div class="hero-text">
+
+                <span class="mini-title">
+                    Featured Magazine
+                </span>
+
+                <h1>
+                    創作を、<br>
+                    もっと自由に。
+                </h1>
+
+                <p>
+                    ENDFIELDは近未来をテーマにした
+                    オリジナルビジュアルマガジンです。
+                </p>
+
+                <a href="endfield.html" class="hero-btn">
+                    詳しく見る →
+                </a>
+
+            </div>
+
+            <div class="hero-image">
+
+    <button class="slide-arrow prev-slide">
+        &#10094;
+    </button>
+
+    <a href="endfield.html" class="hero-cover-link">
+
+        <img
+            class="hero-cover"
+            src="images/endfield.png"
+            alt="ENDFIELD">
+
+    </a>
+
+    <button class="slide-arrow next-slide">
+        &#10095;
+    </button>
+
+</div>iv>
+
+        </div>
+
+
+
+        <!-- MARTHE -->
+        <div class="hero-slide">
+
+            <div class="hero-text">
+
+                <span class="mini-title">
+                    Featured Magazine
+                </span>
+
+                <h1>
+                    幻想を、<br>
+                    一冊に。
+                </h1>
+
+                <p>
+                    MARTHEの世界観を
+                    美しいビジュアルで表現しました。
+                </p>
+
+                <a href="marthe.html" class="hero-btn">
+                    詳しく見る →
+                </a>
+
+            </div>
+
+            <div class="hero-image">
+
+    <button class="slide-arrow prev-slide">
+        &#10094;
+    </button>
+
+    <a href="marthe.html" class="hero-cover-link">
+
+        <img
+            class="hero-cover"
+            src="images/marthe.png"
+            alt="MARTHE">
+
+    </a>
+
+    <button class="slide-arrow next-slide">
+        &#10095;
+    </button>
+
+</div>
+
+        </div>
+
+
+
+        <!-- WULING -->
+        <div class="hero-slide">
+
+            <div class="hero-text">
+
+                <span class="mini-title">
+                    Featured Magazine
+                </span>
+
+                <h1>
+                    未来を、<br>
+                    綴る。
+                </h1>
+
+                <p>
+                    WULINGが描く
+                    独自の近未来アート。
+                </p>
+
+                <a href="wuling.html" class="hero-btn">
+                    詳しく見る →
+                </a>
+
+            </div>
+
+            <div class="hero-image">
+
+    <button class="slide-arrow prev-slide">
+        &#10094;
+    </button>
+
+    <a href="wuling.html" class="hero-cover-link">
+
+        <img
+            class="hero-cover"
+            src="images/wuling.png"
+            alt="WULING">
+
+    </a>
+
+    <button class="slide-arrow next-slide">
+        &#10095;
+    </button>
+
+</div>
+
+        </div>
+
+    </div>
+
+    <div class="hero-navigation">
+
+        <div class="hero-dots">
+
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+
+        </div>
+
+        <div class="hero-progress">
+
+            <div class="hero-progress-bar"></div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<section class="new" id="new">
+
+<h2>New Arrival</h2>
+
+<div class="products">
+
+<a href="endfield.html" class="card">
+
+    <div class="card-image">
+
+        <img
+            class="hero-cover"
+            src="images/endfield.png"
+            alt="ENDFIELD"
+        >
+
+<button
+    class="favorite-btn"
+    type="button"
+    aria-label="ENDFIELDをお気に入りに追加"
+    data-product="ENDFIELD"
+>
+    <img
+        src="images/中抜きハート.png"
+        alt=""
+    >
+</button>
+
+    </div>
+
+    <h3>ENDFIELD</h3>
+
+<div class="rating">
+
+★★★★★
+
+<span>4.3</span>
+
+</div>
+
+<p class="price">
+
+¥980（税込）
+
+</p>
+
+<button>
+
+詳細を見る
+
+</button>
+
+</a>
+
+
+
+<a href="marthe.html" class="card">
+
+    <div class="card-image">
+
+        <img
+            class="hero-cover"
+            src="images/marthe.png"
+            alt="MARTHE"
+        >
+
+<button
+    class="favorite-btn"
+    type="button"
+    aria-label="MARTHEをお気に入りに追加"
+    data-product="MARTHE"
+>
+    <img
+        src="images/中抜きハート.png"
+        alt=""
+    >
+</button>
+
+    </div>
+
+    <h3>MARTHE</h3>
+
+<div class="rating">
+
+★★★★★
+<span>4.5</span>
+
+</div>
+
+<p class="price">
+
+¥1120（税込）
+
+</p>
+
+<button>
+
+詳細を見る
+
+</button>
+
+</a>
+
+
+
+<a href="wuling.html" class="card">
+
+    <div class="card-image">
+
+        <img
+            class="hero-cover"
+            src="images/wuling.png"
+            alt="WULING"
+        >
+
+<button
+    class="favorite-btn"
+    type="button"
+    aria-label="WULINGをお気に入りに追加"
+    data-product="WULING"
+>
+    <img
+        src="images/中抜きハート.png"
+        alt=""
+    >
+</button>
+
+    </div>
+
+    <h3>WULING</h3>
+
+<div class="rating">
+
+★★★★★
+<span>4.8</span>
+
+</div>
+
+<p class="price">
+
+¥1070（税込）
+
+</p>
+
+<button>
+
+詳細を見る
+
+</button>
+
+</a>
+
+</div>
+
+</section>
+
+
+
+<section class="featured" id="featured">
+
+<h2>Featured Collection</h2>
+
+<div class="feature-grid">
+
+<a href="#new" class="feature">
+
+<h3>New Arrival</h3>
+
+<p>
+
+最新のオリジナル雑誌を掲載。
+
+</p>
+
+</a>
+
+<div class="feature">
+
+<h3>Editor's Choice</h3>
+
+<p>
+
+Cover Storeおすすめ作品。
+
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Popular Covers</h3>
+
+<p>
+
+人気の表紙デザインをチェック。
+
+</p>
+
+</div>
+
+</div>
+
+
+</section>
+
+
+
+<section class="about" id="about">
+
+<h2>About Cover Store</h2>
+
+<p>
+
+Cover Storeは、
+個人制作・オリジナル作品を
+もっと気軽に楽しめる場所を目指した
+オンライン書店です。
+
+</p>
+
+</section>
+
+
+
+<footer>
+
+    <div class="footer-logo">
+        Cover Store
+    </div>
+
+    <p>
+        © 2026 Cover Store.
+        All Rights Reserved.
+    </p>
+
+    <div class="fan-notice">
+
+        <p>
+            本サイトは『アークナイツ：エンドフィールド』を題材とした
+            非公式のファンメイド作品です。
+            公式運営とは一切関係ありません。
+        </p>
+
+        <a
+            href="https://endfield.gryphline.com/ja-jp/news/4497"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+            『アークナイツ：エンドフィールド』二次創作ガイドラインはこちら →
+        </a>
+
+    </div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
